@@ -1,16 +1,6 @@
-# Aula 03 - Exercício 03: Vendas que atingiram a meta
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 03 - Python para Data Science.pdf (página 56)
+# Exercício 03 - Meta de vendas
+# Carlos Alexandre Duarte Pereira
 
-'''
-Enunciado:
-Considerando a meta de R$ 500,00 por venda, exibir as vendas que atingiram
-e as que não atingiram a meta. Contar quantas atingiram a meta e calcular
-o percentual em relação à quantidade de vendas.
-'''
-
-# Resolução
 vendas = []
 for i in range(5):
     valor = float(input(f"Valor da venda {i + 1}: R$ "))

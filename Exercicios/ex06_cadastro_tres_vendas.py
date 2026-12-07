@@ -1,16 +1,6 @@
-# Aula 03 - Exercício 06: Lista de dicionários de vendas
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 03 - Python para Data Science.pdf (página 60)
+# Exercício 06 - Cadastro de três vendas
+# Carlos Alexandre Duarte Pereira
 
-'''
-Enunciado:
-Cadastrar três vendas com nome do produto, quantidade vendida e preço
-unitário. Cada venda deve ser um dicionário dentro de uma lista.
-Ao final, exibir todas as vendas cadastradas.
-'''
-
-# Resolução
 vendas = []
 
 for i in range(3):

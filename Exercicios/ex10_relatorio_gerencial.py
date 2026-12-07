@@ -1,17 +1,6 @@
-# Aula 03 - Exercício 10: Relatório gerencial de vendas
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 03 - Python para Data Science.pdf (página 64)
+# Exercício 10 - Relatório de vendas
+# Carlos Alexandre Duarte Pereira
 
-'''
-Enunciado:
-Utilizar as funções anteriores para apresentar um relatório com quantidade
-de vendas, quantidade de produtos, faturamento, ticket médio por registro,
-produto associado à maior venda e valor dessa venda.
-'''
-
-# Resolução
-# Reutilizo as funções dos exercícios 8 e 9 neste arquivo independente.
 def calcular_faturamento(vendas):
     total = 0
     for venda in vendas:

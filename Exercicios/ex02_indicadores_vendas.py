@@ -1,17 +1,6 @@
-# Aula 03 - Exercício 02: Indicadores das vendas
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 03 - Python para Data Science.pdf (página 55)
+# Exercício 02 - Indicadores das vendas
+# Carlos Alexandre Duarte Pereira
 
-'''
-Enunciado:
-Utilizar a lista de vendas da atividade anterior para calcular o valor
-total, a média, a maior venda e a menor venda.
-Exemplo de dados: vendas = [150, 350, 280, 500, 720].
-'''
-
-# Resolução
-# Repito o cadastro para este arquivo funcionar sozinho.
 vendas = []
 for i in range(5):
     valor = float(input(f"Valor da venda {i + 1}: R$ "))

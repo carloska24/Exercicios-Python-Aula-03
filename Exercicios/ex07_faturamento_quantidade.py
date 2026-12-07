@@ -1,16 +1,6 @@
-# Aula 03 - Exercício 07: Faturamento e quantidade de produtos
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 03 - Python para Data Science.pdf (página 61)
+# Exercício 07 - Faturamento e quantidade
+# Carlos Alexandre Duarte Pereira
 
-'''
-Enunciado:
-Usar a lista de dicionários da atividade anterior para exibir o valor
-total de cada venda, o faturamento total e a quantidade de produtos vendidos.
-'''
-
-# Resolução
-# Repito o cadastro do exercício 6 para executar este arquivo sozinho.
 vendas = []
 for i in range(3):
     print(f"\nCadastro da venda {i + 1}")

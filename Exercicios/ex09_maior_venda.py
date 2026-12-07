@@ -1,15 +1,6 @@
-# Aula 03 - Exercício 09: Identificar a maior venda
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 03 - Python para Data Science.pdf (página 63)
+# Exercício 09 - Maior venda
+# Carlos Alexandre Duarte Pereira
 
-'''
-Enunciado:
-Criar a função identificar_maior_venda(vendas), que recebe a lista de vendas
-e retorna o nome do produto e o valor total do maior registro de venda.
-'''
-
-# Resolução
 def identificar_maior_venda(vendas):
     if len(vendas) == 0:
         return None, 0
@@ -23,7 +14,6 @@ def identificar_maior_venda(vendas):
             maior_venda = venda
             maior_valor = valor
 
-    # Retorno os dois resultados em uma tupla.
     return maior_venda["produto"], maior_valor
 
 

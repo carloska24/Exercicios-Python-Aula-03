@@ -1,16 +1,6 @@
-# Aula 03 - Exercício 08: Funções para analisar as vendas
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 03 - Python para Data Science.pdf (página 62)
+# Exercício 08 - Funções para as vendas
+# Carlos Alexandre Duarte Pereira
 
-'''
-Enunciado:
-Criar as funções calcular_faturamento(vendas), calcular_quantidade(vendas)
-e calcular_ticket_medio(vendas). Cada função deve receber a lista de vendas
-e devolver o resultado com return. O ticket médio é o valor por registro.
-'''
-
-# Resolução
 def calcular_faturamento(vendas):
     total = 0
     for venda in vendas:
