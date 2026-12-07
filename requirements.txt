@@ -1,0 +1,2 @@
+# Necessário somente para executar os notebooks em um ambiente Python local.
+ipykernel>=6.29.0
